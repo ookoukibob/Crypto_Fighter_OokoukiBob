@@ -48,7 +48,7 @@ class TradingApplication:
 
 def make_handler(app):
     class Handler(BaseHTTPRequestHandler):
-        server_version="Crypto Fighter/0.2"
+        server_version="Crypto Fighter/0.1"
         def log_message(self,fmt,*args): print("[gui] "+fmt%args)
         def send_json(self,status,payload):
             body=json.dumps(payload,ensure_ascii=False).encode()
