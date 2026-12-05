@@ -72,7 +72,7 @@ The server binds to `127.0.0.1` by default. Do not expose it to an untrusted net
 
 ## Scope and limitations
 
-Crypto Fighter owns market-data ingestion, order-book normalization, execution-cost estimation, virtual portfolio accounting, and paper execution. Strategy research, predictive models, signal generation, and machine-learning algorithms are intentionally kept in the separate [FX-OokoukiBob](https://github.com/ookoukibob/FX-OokoukiBob) repository and may integrate through the documented application/API boundary later.
+Crypto Fighter owns market-data ingestion, order-book normalization, execution-cost estimation, virtual portfolio accounting, and paper execution. Strategy research, predictive models, signal generation, and machine-learning algorithms remain in the separate [FX-OokoukiBob](https://github.com/ookoukibob/FX-OokoukiBob) repository and may integrate through the documented application/API boundary later. The included spread evaluator is an execution-cost calculator, not a predictive strategy model.
 
 The initial feed uses REST polling, not synchronized low-latency WebSocket streams. Exchange-specific fee tiers/assets, tick and lot rules, minimum notionals, inventory rebalancing costs, queue position, and real execution latency are not modeled. A displayed opportunity is not a guaranteed executable profit.
 
