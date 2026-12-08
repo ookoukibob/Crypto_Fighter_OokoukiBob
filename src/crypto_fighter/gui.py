@@ -269,9 +269,10 @@ class CryptoFighterApp:
         self.root.destroy()
 
 
-def main():
+def main(symbols=DEFAULT_SYMBOLS, depth=20, interval=1.5, fee_bps=10.0, quote_budget=10.0):
     root = tk.Tk()
-    CryptoFighterApp(root)
+    CryptoFighterApp(root, symbols=symbols, depth=depth, interval=interval,
+                     fee_bps=fee_bps, quote_budget=quote_budget)
     root.mainloop()
 
 
