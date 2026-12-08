@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "crypto-fighter"
-version = "0.1.0"
-description = "Cross-exchange cryptocurrency paper trading terminal"
+version = "0.2.0"
+description = "Cross-exchange cryptocurrency paper trading desktop application"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []
@@ -15,12 +15,10 @@ dev = ["pytest>=8.0"]
 
 [project.scripts]
 crypto-fighter = "crypto_fighter.cli:main"
+crypto-fighter-gui = "crypto_fighter.gui:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
-
-[tool.setuptools.package-data]
-crypto_fighter = ["web/*.html", "web/*.css", "web/*.js"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
