@@ -40,7 +40,7 @@ def main():
         parser.error("depth/budget/interval must be positive and fee-bps non-negative")
     if args.gui:
         from .gui import main as gui_main
-        gui_main()
+        gui_main(args.symbols, args.depth, args.interval, args.fee_bps, args.budget)
         return
     while True:
         scan_once(args.symbols, args.depth, args.budget, args.fee_bps)
